@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#0b1a2c">
+<title>Pancha Bhoota: The Night of Grace · Version 3</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/icon-180.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Night of Grace">
+  <script type="module" crossorigin src="./assets/index-Cez-Ame4.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DW8lSoPi.css">
+</head>
+<body>
+<canvas id="view" aria-label="A pilgrim on the way through five temples of the elements"></canvas>
+<div id="hud" hidden>
+  <div id="stick" aria-hidden="true"><i></i></div>
+  <p id="hint" role="status"></p>
+  <div id="coach" aria-live="polite"></div>
+  <div id="say" role="status"><b></b><p></p></div>
+  <div id="tray"></div>
+  <div id="life" aria-label="Strength"><i><svg viewBox="0 0 40 44" aria-hidden="true"><path class="fl" d="M20 3c6.5 7.5 8.5 12 8.5 16.2C28.5 24 24.8 27.5 20 27.500s-8.5-3.5-8.5-8.300C11.5 15 13.5 10.5 20 3z"/><path class="fi" d="M20 12.500c3 3.6 4 6 4 8.2 0 2.7-1.8 4.3-4 4.300s-4-1.6-4-4.300c0-2.2 1-4.6 4-8.200z"/><path class="di" d="M3.5 28.500c5 1.9 28 1.9 33 0-.7 8.2-7 13-16.5 13s-15.8-4.8-16.5-13z"/><path class="ri" d="M3.5 28.500c0-1.9 7.4-3.2 16.5-3.200s16.5 1.3 16.5 3.2-7.4 3.2-16.5 3.2-16.5-1.3-16.5-3.200z"/></svg></i><i><svg viewBox="0 0 40 44" aria-hidden="true"><path class="fl" d="M20 3c6.5 7.5 8.5 12 8.5 16.2C28.5 24 24.8 27.5 20 27.500s-8.5-3.5-8.5-8.300C11.5 15 13.5 10.5 20 3z"/><path class="fi" d="M20 12.500c3 3.6 4 6 4 8.2 0 2.7-1.8 4.3-4 4.300s-4-1.6-4-4.300c0-2.2 1-4.6 4-8.200z"/><path class="di" d="M3.5 28.500c5 1.9 28 1.9 33 0-.7 8.2-7 13-16.5 13s-15.8-4.8-16.5-13z"/><path class="ri" d="M3.5 28.500c0-1.9 7.4-3.2 16.5-3.200s16.5 1.3 16.5 3.2-7.4 3.2-16.5 3.2-16.5-1.3-16.5-3.200z"/></svg></i><i><svg viewBox="0 0 40 44" aria-hidden="true"><path class="fl" d="M20 3c6.5 7.5 8.5 12 8.5 16.2C28.5 24 24.8 27.5 20 27.500s-8.5-3.5-8.5-8.300C11.5 15 13.5 10.5 20 3z"/><path class="fi" d="M20 12.500c3 3.6 4 6 4 8.2 0 2.7-1.8 4.3-4 4.300s-4-1.6-4-4.300c0-2.2 1-4.6 4-8.200z"/><path class="di" d="M3.5 28.500c5 1.9 28 1.9 33 0-.7 8.2-7 13-16.5 13s-15.8-4.8-16.5-13z"/><path class="ri" d="M3.5 28.500c0-1.9 7.4-3.2 16.5-3.200s16.5 1.3 16.5 3.2-7.4 3.2-16.5 3.2-16.5-1.3-16.5-3.200z"/></svg></i></div>
+  <button id="act" aria-label="Strike"><svg viewBox="0 0 48 48" aria-hidden="true"><path class="arc" d="M6.500 25A18 18 0 0 1 23 6.500M12.500 24A12 12 0 0 1 22 13M41.500 23A18 18 0 0 1 25 41.500M35.500 24A12 12 0 0 1 26 35"/><path class="staff" d="M9 39 39 9"/><path class="band" d="M12.200 32.800l3 3M32.800 12.200l3 3"/></svg></button>
+  <div id="kama"><div id="beads"></div><button id="pause" aria-label="Kamandalu and settings"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M15 15c0-13 18-13 18 0" class="line"/><path d="M17 19c-7 4-9 11-6.500 17 1.700 4 5 6 9 6h9c4 0 7.300-2 9-6C40 30 38 23 31 19z"/><path d="M15 16.500h18l-2 3H17z" class="rim"/><path d="M11 30c8 2.600 18 2.600 26 0" class="line"/></svg></button></div>
+  <button id="sound" aria-label="Sound" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"/><path class="w" d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a7.800 7.800 0 0 1 0 11"/><path class="x" d="M16 9.500l5 5M21 9.500l-5 5"/></svg></button>
+</div>
+<div id="menu" hidden>
+  <div class="leaf" role="dialog" aria-label="Kamandalu and settings">
+    <svg class="crest" viewBox="0 0 120 44" aria-hidden="true"><path d="M60 4c7 8 9 18 0 30-9-12-7-22 0-30z"/><path d="M60 34C46 34 38 26 36 13c12 2 20 9 24 21zM60 34c14 0 22-8 24-21-12 2-20 9-24 21z"/><path d="M60 35C42 40 26 35 18 24c16-2 30 1 42 11zM60 35c18 5 34 0 42-11-16-2-30 1-42 11z"/></svg>
+    <section class="bag"><h2>Your Kamandalu</h2><div id="slots"></div><p id="tune"></p></section>
+    <section class="set">
+      <label class="vol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17.500V6l10-2v11.500M9 17.500a2.600 2.300 0 1 1-2.600-2.300A2.600 2.300 0 0 1 9 17.500zM19 15.500a2.600 2.300 0 1 1-2.600-2.300A2.600 2.300 0 0 1 19 15.500z"/></svg><span>Music</span><input type="range" min="0" max="100" data-vol="m" aria-label="Volume of music and nature"></label>
+      <label class="vol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500zM15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a7.800 7.800 0 0 1 0 11"/></svg><span>Sound effects</span><input type="range" min="0" max="100" data-vol="s" aria-label="Volume of sound effects"></label>
+    </section>
+    <div class="acts"><button data-act="resume" class="main">Continue</button><button data-act="restart">Restart</button><button data-act="full" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="in" d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/><path class="out" d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg><span>Full screen</span></button></div>
+    <section class="jump"><button data-act="levels" aria-expanded="false">For testing: choose a level</button><div id="levels" hidden></div></section>
+  </div>
+</div>
+<div id="veil"></div>
+<div id="verse" role="note"></div>
+<div id="curtain" hidden><div><svg class="crest" viewBox="0 0 120 44" aria-hidden="true"><path d="M60 4c7 8 9 18 0 30-9-12-7-22 0-30z"/><path d="M60 34C46 34 38 26 36 13c12 2 20 9 24 21zM60 34c14 0 22-8 24-21-12 2-20 9-24 21z"/><path d="M60 35C42 40 26 35 18 24c16-2 30 1 42 11zM60 35c18 5 34 0 42-11-16-2-30 1-42 11z"/></svg><h2></h2><i></i><p></p></div></div>
+<div id="intro" hidden aria-label="Prologue"></div>
+<div id="end" hidden>
+  <div class="blessing"><button data-act="big" aria-label="Show the card larger or smaller"><img id="card" alt="Your blessing card: Adiyogi at dawn"></button><div class="words"><h2>Your darshan of this night</h2><p>A small card to keep, or to share.</p><div class="row"><button data-act="save" class="main">Save</button><button data-act="share" class="main">Share</button><button data-act="restart">Play again</button></div><small></small><a target="_blank" rel="noopener noreferrer"></a></div></div>
+</div>
+<div id="title">
+  <div><h1><em>Pancha Bhoota</em>The Night of Grace</h1><p id="begin">Loading…</p><button id="anew" hidden>Start from the beginning</button><small>Early prototype. Stories, figures and rituals are provisional.</small></div>
+</div>
+<div id="swipe" hidden><div><svg viewBox="0 0 24 40" aria-hidden="true"><path d="M12 36V5M4 13l8-8 8 8"/></svg><h2>Swipe up</h2><p>for the full view, or tap to play like this</p></div></div>
+<div id="error" hidden>This device could not start the 3D view. Please try a current Chrome or Safari.</div>
+</body>
+</html>
