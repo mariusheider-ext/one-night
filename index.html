@@ -13,10 +13,11 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Night of Grace">
-  <script type="module" crossorigin src="./assets/index-D4cU-8vy.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-C8fxsLex.css">
+  <script type="module" crossorigin src="./assets/index-ChlNwICg.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CaBuNtAE.css">
 </head>
 <body>
+<div id="stage">
 <canvas id="view" aria-label="A pilgrim on the way through five temples of the elements"></canvas>
 <div id="hud" hidden>
   <div id="stick" aria-hidden="true"><i></i></div>
@@ -36,6 +37,7 @@
     <section class="set">
       <label class="vol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17.500V6l10-2v11.500M9 17.500a2.600 2.300 0 1 1-2.600-2.300A2.600 2.300 0 0 1 9 17.500zM19 15.500a2.600 2.300 0 1 1-2.600-2.300A2.600 2.300 0 0 1 19 15.500z"/></svg><span>Music</span><input type="range" min="0" max="100" data-vol="m" aria-label="Volume of music and nature"></label>
       <label class="vol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500zM15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a7.800 7.800 0 0 1 0 11"/></svg><span>Sound effects</span><input type="range" min="0" max="100" data-vol="s" aria-label="Volume of sound effects"></label>
+      <button class="flip" data-act="side" role="switch" aria-checked="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.500h15M15.500 5l3.500 3.500L15.500 12M20 15.500H5M8.500 12L5 15.500 8.500 19"/></svg><span>Joystick on the right</span><i></i></button>
     </section>
     <div class="acts"><button data-act="resume" class="main">Continue</button><button data-act="restart">Restart</button><button data-act="full" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="in" d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/><path class="out" d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg><span>Full screen</span></button></div>
     <section class="jump"><button data-act="levels" aria-expanded="false">For testing: choose a level</button><div id="levels" hidden></div></section>
@@ -53,5 +55,6 @@
 </div>
 <div id="swipe" hidden><div><svg viewBox="0 0 24 40" aria-hidden="true"><path d="M12 36V5M4 13l8-8 8 8"/></svg><h2>Swipe up</h2><p>for the full view, or tap to play like this</p></div></div>
 <div id="error" hidden>This device could not start the 3D view. Please try a current Chrome or Safari.</div>
+</div>
 </body>
 </html>
